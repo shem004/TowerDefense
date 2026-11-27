@@ -1,0 +1,741 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		96EF6A4E2A0E5BAB00C91BBC /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6A4D2A0E5BAB00C91BBC /* ViewController.m */; };
+		96EF6A502A0E5BAC00C91BBC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 96EF6A4F2A0E5BAC00C91BBC /* Assets.xcassets */; };
+		96EF6A532A0E5BAC00C91BBC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 96EF6A512A0E5BAC00C91BBC /* Main.storyboard */; };
+		96EF6A772A0E6DEC00C91BBC /* liballegro_primitives.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A5D2A0E6DE800C91BBC /* liballegro_primitives.5.2.dylib */; };
+		96EF6A782A0E6DEC00C91BBC /* liballegro_primitives.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A5D2A0E6DE800C91BBC /* liballegro_primitives.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A792A0E6DEC00C91BBC /* liballegro_ttf.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A5E2A0E6DE800C91BBC /* liballegro_ttf.dylib */; };
+		96EF6A7A2A0E6DEC00C91BBC /* liballegro_ttf.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A5E2A0E6DE800C91BBC /* liballegro_ttf.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A7B2A0E6DEC00C91BBC /* liballegro_memfile.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A5F2A0E6DE800C91BBC /* liballegro_memfile.dylib */; };
+		96EF6A7C2A0E6DEC00C91BBC /* liballegro_memfile.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A5F2A0E6DE800C91BBC /* liballegro_memfile.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A7D2A0E6DEC00C91BBC /* liballegro.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A602A0E6DE900C91BBC /* liballegro.dylib */; };
+		96EF6A7E2A0E6DED00C91BBC /* liballegro.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A602A0E6DE900C91BBC /* liballegro.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A7F2A0E6DED00C91BBC /* liballegro_main.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A612A0E6DE900C91BBC /* liballegro_main.dylib */; };
+		96EF6A802A0E6DED00C91BBC /* liballegro_main.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A612A0E6DE900C91BBC /* liballegro_main.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A812A0E6DED00C91BBC /* liballegro_main.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A622A0E6DE900C91BBC /* liballegro_main.5.2.dylib */; };
+		96EF6A822A0E6DED00C91BBC /* liballegro_main.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A622A0E6DE900C91BBC /* liballegro_main.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A832A0E6DEE00C91BBC /* liballegro_color.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A632A0E6DE900C91BBC /* liballegro_color.dylib */; };
+		96EF6A842A0E6DEE00C91BBC /* liballegro_color.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A632A0E6DE900C91BBC /* liballegro_color.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A852A0E6DEE00C91BBC /* liballegro_acodec.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A642A0E6DE900C91BBC /* liballegro_acodec.5.2.dylib */; };
+		96EF6A862A0E6DEE00C91BBC /* liballegro_acodec.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A642A0E6DE900C91BBC /* liballegro_acodec.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A872A0E6DEF00C91BBC /* liballegro_physfs.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A652A0E6DE900C91BBC /* liballegro_physfs.dylib */; };
+		96EF6A882A0E6DEF00C91BBC /* liballegro_physfs.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A652A0E6DE900C91BBC /* liballegro_physfs.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A892A0E6DEF00C91BBC /* liballegro_font.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A662A0E6DE900C91BBC /* liballegro_font.dylib */; };
+		96EF6A8A2A0E6DF000C91BBC /* liballegro_font.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A662A0E6DE900C91BBC /* liballegro_font.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A8B2A0E6DF000C91BBC /* liballegro_physfs.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A672A0E6DEA00C91BBC /* liballegro_physfs.5.2.dylib */; };
+		96EF6A8C2A0E6DF000C91BBC /* liballegro_physfs.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A672A0E6DEA00C91BBC /* liballegro_physfs.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A8D2A0E6DF100C91BBC /* liballegro_acodec.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A682A0E6DEA00C91BBC /* liballegro_acodec.dylib */; };
+		96EF6A8E2A0E6DF100C91BBC /* liballegro_acodec.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A682A0E6DEA00C91BBC /* liballegro_acodec.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A8F2A0E6DF100C91BBC /* liballegro_video.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A692A0E6DEA00C91BBC /* liballegro_video.5.2.dylib */; };
+		96EF6A902A0E6DF200C91BBC /* liballegro_video.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A692A0E6DEA00C91BBC /* liballegro_video.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A912A0E6DF200C91BBC /* liballegro_ttf.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A6A2A0E6DEA00C91BBC /* liballegro_ttf.5.2.dylib */; };
+		96EF6A922A0E6DF300C91BBC /* liballegro_ttf.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A6A2A0E6DEA00C91BBC /* liballegro_ttf.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A932A0E6DF300C91BBC /* liballegro_audio.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A6B2A0E6DEA00C91BBC /* liballegro_audio.dylib */; };
+		96EF6A942A0E6DF400C91BBC /* liballegro_audio.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A6B2A0E6DEA00C91BBC /* liballegro_audio.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A952A0E6DF400C91BBC /* liballegro.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A6C2A0E6DEA00C91BBC /* liballegro.5.2.dylib */; };
+		96EF6A962A0E6DF500C91BBC /* liballegro.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A6C2A0E6DEA00C91BBC /* liballegro.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A972A0E6DF500C91BBC /* liballegro_primitives.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A6D2A0E6DEA00C91BBC /* liballegro_primitives.dylib */; };
+		96EF6A982A0E6DF600C91BBC /* liballegro_primitives.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A6D2A0E6DEA00C91BBC /* liballegro_primitives.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A992A0E6DF600C91BBC /* liballegro_color.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A6E2A0E6DEB00C91BBC /* liballegro_color.5.2.dylib */; };
+		96EF6A9A2A0E6DF700C91BBC /* liballegro_color.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A6E2A0E6DEB00C91BBC /* liballegro_color.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A9B2A0E6DF700C91BBC /* liballegro_dialog.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A6F2A0E6DEB00C91BBC /* liballegro_dialog.5.2.dylib */; };
+		96EF6A9C2A0E6DF800C91BBC /* liballegro_dialog.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A6F2A0E6DEB00C91BBC /* liballegro_dialog.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A9D2A0E6DF900C91BBC /* liballegro_audio.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A702A0E6DEB00C91BBC /* liballegro_audio.5.2.dylib */; };
+		96EF6A9E2A0E6DF900C91BBC /* liballegro_audio.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A702A0E6DEB00C91BBC /* liballegro_audio.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6A9F2A0E6DFA00C91BBC /* liballegro_image.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A712A0E6DEB00C91BBC /* liballegro_image.5.2.dylib */; };
+		96EF6AA02A0E6DFA00C91BBC /* liballegro_image.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A712A0E6DEB00C91BBC /* liballegro_image.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6AA12A0E6DFB00C91BBC /* liballegro_memfile.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A722A0E6DEB00C91BBC /* liballegro_memfile.5.2.dylib */; };
+		96EF6AA22A0E6DFC00C91BBC /* liballegro_memfile.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A722A0E6DEB00C91BBC /* liballegro_memfile.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6AA32A0E6DFD00C91BBC /* liballegro_font.5.2.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A732A0E6DEB00C91BBC /* liballegro_font.5.2.dylib */; };
+		96EF6AA42A0E6DFD00C91BBC /* liballegro_font.5.2.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A732A0E6DEB00C91BBC /* liballegro_font.5.2.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6AA52A0E6DFE00C91BBC /* liballegro_video.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A742A0E6DEB00C91BBC /* liballegro_video.dylib */; };
+		96EF6AA62A0E6DFF00C91BBC /* liballegro_video.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A742A0E6DEB00C91BBC /* liballegro_video.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6AA72A0E6DFF00C91BBC /* liballegro_image.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A752A0E6DEC00C91BBC /* liballegro_image.dylib */; };
+		96EF6AA82A0E6E0000C91BBC /* liballegro_image.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A752A0E6DEC00C91BBC /* liballegro_image.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6AA92A0E6E0100C91BBC /* liballegro_dialog.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 96EF6A762A0E6DEC00C91BBC /* liballegro_dialog.dylib */; };
+		96EF6AAA2A0E6E0200C91BBC /* liballegro_dialog.dylib in Embed Libraries */ = {isa = PBXBuildFile; fileRef = 96EF6A762A0E6DEC00C91BBC /* liballegro_dialog.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		96EF6AAD2A0E6EC600C91BBC /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AAC2A0E6EC600C91BBC /* main.cpp */; };
+		96EF6AF42A0E7AB100C91BBC /* Resources.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AAE2A0E7AAE00C91BBC /* Resources.cpp */; };
+		96EF6AF52A0E7AB100C91BBC /* Base.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 96EF6AAF2A0E7AAE00C91BBC /* Base.lproj */; };
+		96EF6AF62A0E7AB100C91BBC /* LoseScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AB02A0E7AAE00C91BBC /* LoseScene.cpp */; };
+		96EF6AF72A0E7AB100C91BBC /* Enemy.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AB52A0E7AAE00C91BBC /* Enemy.cpp */; };
+		96EF6AF82A0E7AB100C91BBC /* IControl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AB62A0E7AAE00C91BBC /* IControl.cpp */; };
+		96EF6AF92A0E7AB100C91BBC /* ExplosionEffect.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AB72A0E7AAE00C91BBC /* ExplosionEffect.cpp */; };
+		96EF6AFA2A0E7AB100C91BBC /* GameEngine.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AB92A0E7AAE00C91BBC /* GameEngine.cpp */; };
+		96EF6AFB2A0E7AB100C91BBC /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6ABA2A0E7AAE00C91BBC /* main.cpp */; };
+		96EF6AFC2A0E7AB100C91BBC /* ImageButton.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6ABB2A0E7AAE00C91BBC /* ImageButton.cpp */; };
+		96EF6AFD2A0E7AB100C91BBC /* Point.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6ABD2A0E7AAE00C91BBC /* Point.cpp */; };
+		96EF6AFE2A0E7AB100C91BBC /* resources in Resources */ = {isa = PBXBuildFile; fileRef = 96EF6ABE2A0E7AAF00C91BBC /* resources */; };
+		96EF6AFF2A0E7AB100C91BBC /* Slider.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6ABF2A0E7AAF00C91BBC /* Slider.cpp */; };
+		96EF6B002A0E7AB100C91BBC /* RedNormalEnemy.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AC12A0E7AAF00C91BBC /* RedNormalEnemy.cpp */; };
+		96EF6B012A0E7AB100C91BBC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 96EF6ACB2A0E7AAF00C91BBC /* Assets.xcassets */; };
+		96EF6B022A0E7AB100C91BBC /* Turret.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6ACC2A0E7AAF00C91BBC /* Turret.cpp */; };
+		96EF6B032A0E7AB100C91BBC /* TurretButton.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6ACD2A0E7AAF00C91BBC /* TurretButton.cpp */; };
+		96EF6B042A0E7AB100C91BBC /* WinScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6ACF2A0E7AAF00C91BBC /* WinScene.cpp */; };
+		96EF6B052A0E7AB100C91BBC /* PlayScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AD02A0E7AAF00C91BBC /* PlayScene.cpp */; };
+		96EF6B062A0E7AB100C91BBC /* DirtyEffect.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AD32A0E7AAF00C91BBC /* DirtyEffect.cpp */; };
+		96EF6B072A0E7AB100C91BBC /* IObject.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AD42A0E7AAF00C91BBC /* IObject.cpp */; };
+		96EF6B082A0E7AB100C91BBC /* PlugGunTurret.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AD52A0E7AB000C91BBC /* PlugGunTurret.cpp */; };
+		96EF6B092A0E7AB100C91BBC /* Sprite.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AD72A0E7AB000C91BBC /* Sprite.cpp */; };
+		96EF6B0A2A0E7AB100C91BBC /* Allegro5Exception.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AD82A0E7AB000C91BBC /* Allegro5Exception.cpp */; };
+		96EF6B0B2A0E7AB100C91BBC /* LOG.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AD92A0E7AB000C91BBC /* LOG.cpp */; };
+		96EF6B0C2A0E7AB100C91BBC /* IScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6ADC2A0E7AB000C91BBC /* IScene.cpp */; };
+		96EF6B0D2A0E7AB100C91BBC /* NTHU_I2P_MiniProject2.entitlements.xml in Resources */ = {isa = PBXBuildFile; fileRef = 96EF6ADE2A0E7AB000C91BBC /* NTHU_I2P_MiniProject2.entitlements.xml */; };
+		96EF6B0E2A0E7AB100C91BBC /* Image.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AE12A0E7AB000C91BBC /* Image.cpp */; };
+		96EF6B0F2A0E7AB100C91BBC /* log.txt in Resources */ = {isa = PBXBuildFile; fileRef = 96EF6AE22A0E7AB000C91BBC /* log.txt */; };
+		96EF6B102A0E7AB100C91BBC /* WoodBullet.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AE42A0E7AB000C91BBC /* WoodBullet.cpp */; };
+		96EF6B112A0E7AB100C91BBC /* Collider.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AE82A0E7AB000C91BBC /* Collider.cpp */; };
+		96EF6B122A0E7AB100C91BBC /* AudioHelper.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AE92A0E7AB000C91BBC /* AudioHelper.cpp */; };
+		96EF6B132A0E7AB100C91BBC /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AEB2A0E7AB100C91BBC /* ViewController.m */; };
+		96EF6B142A0E7AB100C91BBC /* Label.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AEC2A0E7AB100C91BBC /* Label.cpp */; };
+		96EF6B152A0E7AB100C91BBC /* Bullet.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AEE2A0E7AB100C91BBC /* Bullet.cpp */; };
+		96EF6B162A0E7AB100C91BBC /* StageSelectScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AEF2A0E7AB100C91BBC /* StageSelectScene.cpp */; };
+		96EF6B172A0E7AB100C91BBC /* StartScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AF02A0E7AB100C91BBC /* StartScene.cpp */; };
+		96EF6B182A0E7AB100C91BBC /* Plane.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AF12A0E7AB100C91BBC /* Plane.cpp */; };
+		96EF6B192A0E7AB100C91BBC /* Group.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 96EF6AF32A0E7AB100C91BBC /* Group.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		96EF6AAB2A0E6E0300C91BBC /* Embed Libraries */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				96EF6A8E2A0E6DF100C91BBC /* liballegro_acodec.dylib in Embed Libraries */,
+				96EF6AA82A0E6E0000C91BBC /* liballegro_image.dylib in Embed Libraries */,
+				96EF6A922A0E6DF300C91BBC /* liballegro_ttf.5.2.dylib in Embed Libraries */,
+				96EF6A7A2A0E6DEC00C91BBC /* liballegro_ttf.dylib in Embed Libraries */,
+				96EF6A902A0E6DF200C91BBC /* liballegro_video.5.2.dylib in Embed Libraries */,
+				96EF6A882A0E6DEF00C91BBC /* liballegro_physfs.dylib in Embed Libraries */,
+				96EF6A822A0E6DED00C91BBC /* liballegro_main.5.2.dylib in Embed Libraries */,
+				96EF6A962A0E6DF500C91BBC /* liballegro.5.2.dylib in Embed Libraries */,
+				96EF6AA42A0E6DFD00C91BBC /* liballegro_font.5.2.dylib in Embed Libraries */,
+				96EF6A9C2A0E6DF800C91BBC /* liballegro_dialog.5.2.dylib in Embed Libraries */,
+				96EF6A802A0E6DED00C91BBC /* liballegro_main.dylib in Embed Libraries */,
+				96EF6A8A2A0E6DF000C91BBC /* liballegro_font.dylib in Embed Libraries */,
+				96EF6AA22A0E6DFC00C91BBC /* liballegro_memfile.5.2.dylib in Embed Libraries */,
+				96EF6AAA2A0E6E0200C91BBC /* liballegro_dialog.dylib in Embed Libraries */,
+				96EF6A862A0E6DEE00C91BBC /* liballegro_acodec.5.2.dylib in Embed Libraries */,
+				96EF6AA02A0E6DFA00C91BBC /* liballegro_image.5.2.dylib in Embed Libraries */,
+				96EF6A7C2A0E6DEC00C91BBC /* liballegro_memfile.dylib in Embed Libraries */,
+				96EF6A782A0E6DEC00C91BBC /* liballegro_primitives.5.2.dylib in Embed Libraries */,
+				96EF6A9E2A0E6DF900C91BBC /* liballegro_audio.5.2.dylib in Embed Libraries */,
+				96EF6A9A2A0E6DF700C91BBC /* liballegro_color.5.2.dylib in Embed Libraries */,
+				96EF6A7E2A0E6DED00C91BBC /* liballegro.dylib in Embed Libraries */,
+				96EF6AA62A0E6DFF00C91BBC /* liballegro_video.dylib in Embed Libraries */,
+				96EF6A8C2A0E6DF000C91BBC /* liballegro_physfs.5.2.dylib in Embed Libraries */,
+				96EF6A842A0E6DEE00C91BBC /* liballegro_color.dylib in Embed Libraries */,
+				96EF6A982A0E6DF600C91BBC /* liballegro_primitives.dylib in Embed Libraries */,
+				96EF6A942A0E6DF400C91BBC /* liballegro_audio.dylib in Embed Libraries */,
+			);
+			name = "Embed Libraries";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		96EF6A462A0E5BAB00C91BBC /* allegro-test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "allegro-test.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		96EF6A4C2A0E5BAB00C91BBC /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		96EF6A4D2A0E5BAB00C91BBC /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		96EF6A4F2A0E5BAC00C91BBC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		96EF6A522A0E5BAC00C91BBC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		96EF6A562A0E5BAC00C91BBC /* allegro_test.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = allegro_test.entitlements; sourceTree = "<group>"; };
+		96EF6A5D2A0E6DE800C91BBC /* liballegro_primitives.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_primitives.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_primitives.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A5E2A0E6DE800C91BBC /* liballegro_ttf.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_ttf.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_ttf.dylib; sourceTree = "<group>"; };
+		96EF6A5F2A0E6DE800C91BBC /* liballegro_memfile.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_memfile.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_memfile.dylib; sourceTree = "<group>"; };
+		96EF6A602A0E6DE900C91BBC /* liballegro.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro.dylib; sourceTree = "<group>"; };
+		96EF6A612A0E6DE900C91BBC /* liballegro_main.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_main.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_main.dylib; sourceTree = "<group>"; };
+		96EF6A622A0E6DE900C91BBC /* liballegro_main.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_main.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_main.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A632A0E6DE900C91BBC /* liballegro_color.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_color.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_color.dylib; sourceTree = "<group>"; };
+		96EF6A642A0E6DE900C91BBC /* liballegro_acodec.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_acodec.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_acodec.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A652A0E6DE900C91BBC /* liballegro_physfs.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_physfs.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_physfs.dylib; sourceTree = "<group>"; };
+		96EF6A662A0E6DE900C91BBC /* liballegro_font.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_font.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_font.dylib; sourceTree = "<group>"; };
+		96EF6A672A0E6DEA00C91BBC /* liballegro_physfs.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_physfs.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_physfs.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A682A0E6DEA00C91BBC /* liballegro_acodec.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_acodec.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_acodec.dylib; sourceTree = "<group>"; };
+		96EF6A692A0E6DEA00C91BBC /* liballegro_video.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_video.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_video.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A6A2A0E6DEA00C91BBC /* liballegro_ttf.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_ttf.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_ttf.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A6B2A0E6DEA00C91BBC /* liballegro_audio.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_audio.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_audio.dylib; sourceTree = "<group>"; };
+		96EF6A6C2A0E6DEA00C91BBC /* liballegro.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A6D2A0E6DEA00C91BBC /* liballegro_primitives.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_primitives.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_primitives.dylib; sourceTree = "<group>"; };
+		96EF6A6E2A0E6DEB00C91BBC /* liballegro_color.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_color.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_color.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A6F2A0E6DEB00C91BBC /* liballegro_dialog.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_dialog.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_dialog.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A702A0E6DEB00C91BBC /* liballegro_audio.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_audio.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_audio.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A712A0E6DEB00C91BBC /* liballegro_image.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_image.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_image.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A722A0E6DEB00C91BBC /* liballegro_memfile.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_memfile.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_memfile.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A732A0E6DEB00C91BBC /* liballegro_font.5.2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_font.5.2.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_font.5.2.dylib; sourceTree = "<group>"; };
+		96EF6A742A0E6DEB00C91BBC /* liballegro_video.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_video.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_video.dylib; sourceTree = "<group>"; };
+		96EF6A752A0E6DEC00C91BBC /* liballegro_image.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_image.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_image.dylib; sourceTree = "<group>"; };
+		96EF6A762A0E6DEC00C91BBC /* liballegro_dialog.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = liballegro_dialog.dylib; path = ../../../../../../../opt/homebrew/Cellar/allegro/5.2.8.0_2/lib/liballegro_dialog.dylib; sourceTree = "<group>"; };
+		96EF6AAC2A0E6EC600C91BBC /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		96EF6AAE2A0E7AAE00C91BBC /* Resources.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Resources.cpp; path = ../TowerDefense/Resources.cpp; sourceTree = "<group>"; };
+		96EF6AAF2A0E7AAE00C91BBC /* Base.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Base.lproj; path = ../TowerDefense/Base.lproj; sourceTree = "<group>"; };
+		96EF6AB02A0E7AAE00C91BBC /* LoseScene.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = LoseScene.cpp; path = ../TowerDefense/LoseScene.cpp; sourceTree = "<group>"; };
+		96EF6AB12A0E7AAE00C91BBC /* Slider.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Slider.hpp; path = ../TowerDefense/Slider.hpp; sourceTree = "<group>"; };
+		96EF6AB22A0E7AAE00C91BBC /* LOG.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = LOG.hpp; path = ../TowerDefense/LOG.hpp; sourceTree = "<group>"; };
+		96EF6AB32A0E7AAE00C91BBC /* Image.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Image.hpp; path = ../TowerDefense/Image.hpp; sourceTree = "<group>"; };
+		96EF6AB42A0E7AAE00C91BBC /* Bullet.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Bullet.hpp; path = ../TowerDefense/Bullet.hpp; sourceTree = "<group>"; };
+		96EF6AB52A0E7AAE00C91BBC /* Enemy.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Enemy.cpp; path = ../TowerDefense/Enemy.cpp; sourceTree = "<group>"; };
+		96EF6AB62A0E7AAE00C91BBC /* IControl.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = IControl.cpp; path = ../TowerDefense/IControl.cpp; sourceTree = "<group>"; };
+		96EF6AB72A0E7AAE00C91BBC /* ExplosionEffect.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = ExplosionEffect.cpp; path = ../TowerDefense/ExplosionEffect.cpp; sourceTree = "<group>"; };
+		96EF6AB82A0E7AAE00C91BBC /* LoseScene.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = LoseScene.hpp; path = ../TowerDefense/LoseScene.hpp; sourceTree = "<group>"; };
+		96EF6AB92A0E7AAE00C91BBC /* GameEngine.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = GameEngine.cpp; path = ../TowerDefense/GameEngine.cpp; sourceTree = "<group>"; };
+		96EF6ABA2A0E7AAE00C91BBC /* main.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = main.cpp; path = ../TowerDefense/main.cpp; sourceTree = "<group>"; };
+		96EF6ABB2A0E7AAE00C91BBC /* ImageButton.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = ImageButton.cpp; path = ../TowerDefense/ImageButton.cpp; sourceTree = "<group>"; };
+		96EF6ABC2A0E7AAE00C91BBC /* IControl.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = IControl.hpp; path = ../TowerDefense/IControl.hpp; sourceTree = "<group>"; };
+		96EF6ABD2A0E7AAE00C91BBC /* Point.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Point.cpp; path = ../TowerDefense/Point.cpp; sourceTree = "<group>"; };
+		96EF6ABE2A0E7AAF00C91BBC /* resources */ = {isa = PBXFileReference; lastKnownFileType = folder; name = resources; path = ../TowerDefense/resources; sourceTree = "<group>"; };
+		96EF6ABF2A0E7AAF00C91BBC /* Slider.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Slider.cpp; path = ../TowerDefense/Slider.cpp; sourceTree = "<group>"; };
+		96EF6AC02A0E7AAF00C91BBC /* ExplosionEffect.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = ExplosionEffect.hpp; path = ../TowerDefense/ExplosionEffect.hpp; sourceTree = "<group>"; };
+		96EF6AC12A0E7AAF00C91BBC /* RedNormalEnemy.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = RedNormalEnemy.cpp; path = ../TowerDefense/RedNormalEnemy.cpp; sourceTree = "<group>"; };
+		96EF6AC22A0E7AAF00C91BBC /* StartScene.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = StartScene.hpp; path = ../TowerDefense/StartScene.hpp; sourceTree = "<group>"; };
+		96EF6AC32A0E7AAF00C91BBC /* Point.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Point.hpp; path = ../TowerDefense/Point.hpp; sourceTree = "<group>"; };
+		96EF6AC42A0E7AAF00C91BBC /* IObject.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = IObject.hpp; path = ../TowerDefense/IObject.hpp; sourceTree = "<group>"; };
+		96EF6AC52A0E7AAF00C91BBC /* Label.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Label.hpp; path = ../TowerDefense/Label.hpp; sourceTree = "<group>"; };
+		96EF6AC62A0E7AAF00C91BBC /* GameEngine.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = GameEngine.hpp; path = ../TowerDefense/GameEngine.hpp; sourceTree = "<group>"; };
+		96EF6AC72A0E7AAF00C91BBC /* Turret.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Turret.hpp; path = ../TowerDefense/Turret.hpp; sourceTree = "<group>"; };
+		96EF6AC82A0E7AAF00C91BBC /* TurretButton.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = TurretButton.hpp; path = ../TowerDefense/TurretButton.hpp; sourceTree = "<group>"; };
+		96EF6AC92A0E7AAF00C91BBC /* WinScene.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = WinScene.hpp; path = ../TowerDefense/WinScene.hpp; sourceTree = "<group>"; };
+		96EF6ACA2A0E7AAF00C91BBC /* WoodBullet.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = WoodBullet.hpp; path = ../TowerDefense/WoodBullet.hpp; sourceTree = "<group>"; };
+		96EF6ACB2A0E7AAF00C91BBC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = ../TowerDefense/Assets.xcassets; sourceTree = "<group>"; };
+		96EF6ACC2A0E7AAF00C91BBC /* Turret.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Turret.cpp; path = ../TowerDefense/Turret.cpp; sourceTree = "<group>"; };
+		96EF6ACD2A0E7AAF00C91BBC /* TurretButton.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = TurretButton.cpp; path = ../TowerDefense/TurretButton.cpp; sourceTree = "<group>"; };
+		96EF6ACE2A0E7AAF00C91BBC /* Enemy.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Enemy.hpp; path = ../TowerDefense/Enemy.hpp; sourceTree = "<group>"; };
+		96EF6ACF2A0E7AAF00C91BBC /* WinScene.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = WinScene.cpp; path = ../TowerDefense/WinScene.cpp; sourceTree = "<group>"; };
+		96EF6AD02A0E7AAF00C91BBC /* PlayScene.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PlayScene.cpp; path = ../TowerDefense/PlayScene.cpp; sourceTree = "<group>"; };
+		96EF6AD12A0E7AAF00C91BBC /* PlayScene.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = PlayScene.hpp; path = ../TowerDefense/PlayScene.hpp; sourceTree = "<group>"; };
+		96EF6AD22A0E7AAF00C91BBC /* ViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ViewController.h; path = ../TowerDefense/ViewController.h; sourceTree = "<group>"; };
+		96EF6AD32A0E7AAF00C91BBC /* DirtyEffect.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = DirtyEffect.cpp; path = ../TowerDefense/DirtyEffect.cpp; sourceTree = "<group>"; };
+		96EF6AD42A0E7AAF00C91BBC /* IObject.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = IObject.cpp; path = ../TowerDefense/IObject.cpp; sourceTree = "<group>"; };
+		96EF6AD52A0E7AB000C91BBC /* PlugGunTurret.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = PlugGunTurret.cpp; path = ../TowerDefense/PlugGunTurret.cpp; sourceTree = "<group>"; };
+		96EF6AD62A0E7AB000C91BBC /* StageSelectScene.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = StageSelectScene.hpp; path = ../TowerDefense/StageSelectScene.hpp; sourceTree = "<group>"; };
+		96EF6AD72A0E7AB000C91BBC /* Sprite.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Sprite.cpp; path = ../TowerDefense/Sprite.cpp; sourceTree = "<group>"; };
+		96EF6AD82A0E7AB000C91BBC /* Allegro5Exception.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Allegro5Exception.cpp; path = ../TowerDefense/Allegro5Exception.cpp; sourceTree = "<group>"; };
+		96EF6AD92A0E7AB000C91BBC /* LOG.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = LOG.cpp; path = ../TowerDefense/LOG.cpp; sourceTree = "<group>"; };
+		96EF6ADA2A0E7AB000C91BBC /* Allegro5Exception.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Allegro5Exception.hpp; path = ../TowerDefense/Allegro5Exception.hpp; sourceTree = "<group>"; };
+		96EF6ADB2A0E7AB000C91BBC /* RedNormalEnemy.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = RedNormalEnemy.hpp; path = ../TowerDefense/RedNormalEnemy.hpp; sourceTree = "<group>"; };
+		96EF6ADC2A0E7AB000C91BBC /* IScene.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = IScene.cpp; path = ../TowerDefense/IScene.cpp; sourceTree = "<group>"; };
+		96EF6ADD2A0E7AB000C91BBC /* DirtyEffect.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = DirtyEffect.hpp; path = ../TowerDefense/DirtyEffect.hpp; sourceTree = "<group>"; };
+		96EF6ADE2A0E7AB000C91BBC /* NTHU_I2P_MiniProject2.entitlements.xml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; name = NTHU_I2P_MiniProject2.entitlements.xml; path = ../TowerDefense/NTHU_I2P_MiniProject2.entitlements.xml; sourceTree = "<group>"; };
+		96EF6ADF2A0E7AB000C91BBC /* Sprite.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Sprite.hpp; path = ../TowerDefense/Sprite.hpp; sourceTree = "<group>"; };
+		96EF6AE02A0E7AB000C91BBC /* AudioHelper.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = AudioHelper.hpp; path = ../TowerDefense/AudioHelper.hpp; sourceTree = "<group>"; };
+		96EF6AE12A0E7AB000C91BBC /* Image.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Image.cpp; path = ../TowerDefense/Image.cpp; sourceTree = "<group>"; };
+		96EF6AE22A0E7AB000C91BBC /* log.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = log.txt; path = ../TowerDefense/log.txt; sourceTree = "<group>"; };
+		96EF6AE32A0E7AB000C91BBC /* PlugGunTurret.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = PlugGunTurret.hpp; path = ../TowerDefense/PlugGunTurret.hpp; sourceTree = "<group>"; };
+		96EF6AE42A0E7AB000C91BBC /* WoodBullet.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = WoodBullet.cpp; path = ../TowerDefense/WoodBullet.cpp; sourceTree = "<group>"; };
+		96EF6AE52A0E7AB000C91BBC /* ImageButton.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = ImageButton.hpp; path = ../TowerDefense/ImageButton.hpp; sourceTree = "<group>"; };
+		96EF6AE62A0E7AB000C91BBC /* Collider.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Collider.hpp; path = ../TowerDefense/Collider.hpp; sourceTree = "<group>"; };
+		96EF6AE72A0E7AB000C91BBC /* Group.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Group.hpp; path = ../TowerDefense/Group.hpp; sourceTree = "<group>"; };
+		96EF6AE82A0E7AB000C91BBC /* Collider.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Collider.cpp; path = ../TowerDefense/Collider.cpp; sourceTree = "<group>"; };
+		96EF6AE92A0E7AB000C91BBC /* AudioHelper.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = AudioHelper.cpp; path = ../TowerDefense/AudioHelper.cpp; sourceTree = "<group>"; };
+		96EF6AEA2A0E7AB100C91BBC /* Resources.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Resources.hpp; path = ../TowerDefense/Resources.hpp; sourceTree = "<group>"; };
+		96EF6AEB2A0E7AB100C91BBC /* ViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = ViewController.m; path = ../TowerDefense/ViewController.m; sourceTree = "<group>"; };
+		96EF6AEC2A0E7AB100C91BBC /* Label.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Label.cpp; path = ../TowerDefense/Label.cpp; sourceTree = "<group>"; };
+		96EF6AED2A0E7AB100C91BBC /* IScene.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = IScene.hpp; path = ../TowerDefense/IScene.hpp; sourceTree = "<group>"; };
+		96EF6AEE2A0E7AB100C91BBC /* Bullet.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Bullet.cpp; path = ../TowerDefense/Bullet.cpp; sourceTree = "<group>"; };
+		96EF6AEF2A0E7AB100C91BBC /* StageSelectScene.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = StageSelectScene.cpp; path = ../TowerDefense/StageSelectScene.cpp; sourceTree = "<group>"; };
+		96EF6AF02A0E7AB100C91BBC /* StartScene.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = StartScene.cpp; path = ../TowerDefense/StartScene.cpp; sourceTree = "<group>"; };
+		96EF6AF12A0E7AB100C91BBC /* Plane.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Plane.cpp; path = ../TowerDefense/Plane.cpp; sourceTree = "<group>"; };
+		96EF6AF22A0E7AB100C91BBC /* Plane.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Plane.hpp; path = ../TowerDefense/Plane.hpp; sourceTree = "<group>"; };
+		96EF6AF32A0E7AB100C91BBC /* Group.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Group.cpp; path = ../TowerDefense/Group.cpp; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		96EF6A432A0E5BAB00C91BBC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96EF6A8D2A0E6DF100C91BBC /* liballegro_acodec.dylib in Frameworks */,
+				96EF6AA72A0E6DFF00C91BBC /* liballegro_image.dylib in Frameworks */,
+				96EF6A912A0E6DF200C91BBC /* liballegro_ttf.5.2.dylib in Frameworks */,
+				96EF6A792A0E6DEC00C91BBC /* liballegro_ttf.dylib in Frameworks */,
+				96EF6A8F2A0E6DF100C91BBC /* liballegro_video.5.2.dylib in Frameworks */,
+				96EF6A872A0E6DEF00C91BBC /* liballegro_physfs.dylib in Frameworks */,
+				96EF6A812A0E6DED00C91BBC /* liballegro_main.5.2.dylib in Frameworks */,
+				96EF6A952A0E6DF400C91BBC /* liballegro.5.2.dylib in Frameworks */,
+				96EF6AA32A0E6DFD00C91BBC /* liballegro_font.5.2.dylib in Frameworks */,
+				96EF6A9B2A0E6DF700C91BBC /* liballegro_dialog.5.2.dylib in Frameworks */,
+				96EF6A7F2A0E6DED00C91BBC /* liballegro_main.dylib in Frameworks */,
+				96EF6A892A0E6DEF00C91BBC /* liballegro_font.dylib in Frameworks */,
+				96EF6AA12A0E6DFB00C91BBC /* liballegro_memfile.5.2.dylib in Frameworks */,
+				96EF6AA92A0E6E0100C91BBC /* liballegro_dialog.dylib in Frameworks */,
+				96EF6A852A0E6DEE00C91BBC /* liballegro_acodec.5.2.dylib in Frameworks */,
+				96EF6A9F2A0E6DFA00C91BBC /* liballegro_image.5.2.dylib in Frameworks */,
+				96EF6A7B2A0E6DEC00C91BBC /* liballegro_memfile.dylib in Frameworks */,
+				96EF6A772A0E6DEC00C91BBC /* liballegro_primitives.5.2.dylib in Frameworks */,
+				96EF6A9D2A0E6DF900C91BBC /* liballegro_audio.5.2.dylib in Frameworks */,
+				96EF6A992A0E6DF600C91BBC /* liballegro_color.5.2.dylib in Frameworks */,
+				96EF6A7D2A0E6DEC00C91BBC /* liballegro.dylib in Frameworks */,
+				96EF6AA52A0E6DFE00C91BBC /* liballegro_video.dylib in Frameworks */,
+				96EF6A8B2A0E6DF000C91BBC /* liballegro_physfs.5.2.dylib in Frameworks */,
+				96EF6A832A0E6DEE00C91BBC /* liballegro_color.dylib in Frameworks */,
+				96EF6A972A0E6DF500C91BBC /* liballegro_primitives.dylib in Frameworks */,
+				96EF6A932A0E6DF300C91BBC /* liballegro_audio.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		96EF6A3D2A0E5BAB00C91BBC = {
+			isa = PBXGroup;
+			children = (
+				96EF6AAC2A0E6EC600C91BBC /* main.cpp */,
+				96EF6AD82A0E7AB000C91BBC /* Allegro5Exception.cpp */,
+				96EF6ADA2A0E7AB000C91BBC /* Allegro5Exception.hpp */,
+				96EF6ACB2A0E7AAF00C91BBC /* Assets.xcassets */,
+				96EF6AE92A0E7AB000C91BBC /* AudioHelper.cpp */,
+				96EF6AE02A0E7AB000C91BBC /* AudioHelper.hpp */,
+				96EF6AAF2A0E7AAE00C91BBC /* Base.lproj */,
+				96EF6AEE2A0E7AB100C91BBC /* Bullet.cpp */,
+				96EF6AB42A0E7AAE00C91BBC /* Bullet.hpp */,
+				96EF6AE82A0E7AB000C91BBC /* Collider.cpp */,
+				96EF6AE62A0E7AB000C91BBC /* Collider.hpp */,
+				96EF6AD32A0E7AAF00C91BBC /* DirtyEffect.cpp */,
+				96EF6ADD2A0E7AB000C91BBC /* DirtyEffect.hpp */,
+				96EF6AB52A0E7AAE00C91BBC /* Enemy.cpp */,
+				96EF6ACE2A0E7AAF00C91BBC /* Enemy.hpp */,
+				96EF6AB72A0E7AAE00C91BBC /* ExplosionEffect.cpp */,
+				96EF6AC02A0E7AAF00C91BBC /* ExplosionEffect.hpp */,
+				96EF6AB92A0E7AAE00C91BBC /* GameEngine.cpp */,
+				96EF6AC62A0E7AAF00C91BBC /* GameEngine.hpp */,
+				96EF6AF32A0E7AB100C91BBC /* Group.cpp */,
+				96EF6AE72A0E7AB000C91BBC /* Group.hpp */,
+				96EF6AB62A0E7AAE00C91BBC /* IControl.cpp */,
+				96EF6ABC2A0E7AAE00C91BBC /* IControl.hpp */,
+				96EF6AE12A0E7AB000C91BBC /* Image.cpp */,
+				96EF6AB32A0E7AAE00C91BBC /* Image.hpp */,
+				96EF6ABB2A0E7AAE00C91BBC /* ImageButton.cpp */,
+				96EF6AE52A0E7AB000C91BBC /* ImageButton.hpp */,
+				96EF6AD42A0E7AAF00C91BBC /* IObject.cpp */,
+				96EF6AC42A0E7AAF00C91BBC /* IObject.hpp */,
+				96EF6ADC2A0E7AB000C91BBC /* IScene.cpp */,
+				96EF6AED2A0E7AB100C91BBC /* IScene.hpp */,
+				96EF6AEC2A0E7AB100C91BBC /* Label.cpp */,
+				96EF6AC52A0E7AAF00C91BBC /* Label.hpp */,
+				96EF6AD92A0E7AB000C91BBC /* LOG.cpp */,
+				96EF6AB22A0E7AAE00C91BBC /* LOG.hpp */,
+				96EF6AE22A0E7AB000C91BBC /* log.txt */,
+				96EF6AB02A0E7AAE00C91BBC /* LoseScene.cpp */,
+				96EF6AB82A0E7AAE00C91BBC /* LoseScene.hpp */,
+				96EF6ABA2A0E7AAE00C91BBC /* main.cpp */,
+				96EF6ADE2A0E7AB000C91BBC /* NTHU_I2P_MiniProject2.entitlements.xml */,
+				96EF6AF12A0E7AB100C91BBC /* Plane.cpp */,
+				96EF6AF22A0E7AB100C91BBC /* Plane.hpp */,
+				96EF6AD02A0E7AAF00C91BBC /* PlayScene.cpp */,
+				96EF6AD12A0E7AAF00C91BBC /* PlayScene.hpp */,
+				96EF6AD52A0E7AB000C91BBC /* PlugGunTurret.cpp */,
+				96EF6AE32A0E7AB000C91BBC /* PlugGunTurret.hpp */,
+				96EF6ABD2A0E7AAE00C91BBC /* Point.cpp */,
+				96EF6AC32A0E7AAF00C91BBC /* Point.hpp */,
+				96EF6AC12A0E7AAF00C91BBC /* RedNormalEnemy.cpp */,
+				96EF6ADB2A0E7AB000C91BBC /* RedNormalEnemy.hpp */,
+				96EF6ABE2A0E7AAF00C91BBC /* resources */,
+				96EF6AAE2A0E7AAE00C91BBC /* Resources.cpp */,
+				96EF6AEA2A0E7AB100C91BBC /* Resources.hpp */,
+				96EF6ABF2A0E7AAF00C91BBC /* Slider.cpp */,
+				96EF6AB12A0E7AAE00C91BBC /* Slider.hpp */,
+				96EF6AD72A0E7AB000C91BBC /* Sprite.cpp */,
+				96EF6ADF2A0E7AB000C91BBC /* Sprite.hpp */,
+				96EF6AEF2A0E7AB100C91BBC /* StageSelectScene.cpp */,
+				96EF6AD62A0E7AB000C91BBC /* StageSelectScene.hpp */,
+				96EF6AF02A0E7AB100C91BBC /* StartScene.cpp */,
+				96EF6AC22A0E7AAF00C91BBC /* StartScene.hpp */,
+				96EF6ACC2A0E7AAF00C91BBC /* Turret.cpp */,
+				96EF6AC72A0E7AAF00C91BBC /* Turret.hpp */,
+				96EF6ACD2A0E7AAF00C91BBC /* TurretButton.cpp */,
+				96EF6AC82A0E7AAF00C91BBC /* TurretButton.hpp */,
+				96EF6AD22A0E7AAF00C91BBC /* ViewController.h */,
+				96EF6AEB2A0E7AB100C91BBC /* ViewController.m */,
+				96EF6ACF2A0E7AAF00C91BBC /* WinScene.cpp */,
+				96EF6AC92A0E7AAF00C91BBC /* WinScene.hpp */,
+				96EF6AE42A0E7AB000C91BBC /* WoodBullet.cpp */,
+				96EF6ACA2A0E7AAF00C91BBC /* WoodBullet.hpp */,
+				96EF6A5C2A0E6DE800C91BBC /* Frameworks */,
+				96EF6A482A0E5BAB00C91BBC /* allegro-test */,
+				96EF6A472A0E5BAB00C91BBC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		96EF6A472A0E5BAB00C91BBC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				96EF6A462A0E5BAB00C91BBC /* allegro-test.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		96EF6A482A0E5BAB00C91BBC /* allegro-test */ = {
+			isa = PBXGroup;
+			children = (
+				96EF6A4C2A0E5BAB00C91BBC /* ViewController.h */,
+				96EF6A4D2A0E5BAB00C91BBC /* ViewController.m */,
+				96EF6A4F2A0E5BAC00C91BBC /* Assets.xcassets */,
+				96EF6A512A0E5BAC00C91BBC /* Main.storyboard */,
+				96EF6A562A0E5BAC00C91BBC /* allegro_test.entitlements */,
+			);
+			path = "allegro-test";
+			sourceTree = "<group>";
+		};
+		96EF6A5C2A0E6DE800C91BBC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				96EF6A642A0E6DE900C91BBC /* liballegro_acodec.5.2.dylib */,
+				96EF6A682A0E6DEA00C91BBC /* liballegro_acodec.dylib */,
+				96EF6A702A0E6DEB00C91BBC /* liballegro_audio.5.2.dylib */,
+				96EF6A6B2A0E6DEA00C91BBC /* liballegro_audio.dylib */,
+				96EF6A6E2A0E6DEB00C91BBC /* liballegro_color.5.2.dylib */,
+				96EF6A632A0E6DE900C91BBC /* liballegro_color.dylib */,
+				96EF6A6F2A0E6DEB00C91BBC /* liballegro_dialog.5.2.dylib */,
+				96EF6A762A0E6DEC00C91BBC /* liballegro_dialog.dylib */,
+				96EF6A732A0E6DEB00C91BBC /* liballegro_font.5.2.dylib */,
+				96EF6A662A0E6DE900C91BBC /* liballegro_font.dylib */,
+				96EF6A712A0E6DEB00C91BBC /* liballegro_image.5.2.dylib */,
+				96EF6A752A0E6DEC00C91BBC /* liballegro_image.dylib */,
+				96EF6A622A0E6DE900C91BBC /* liballegro_main.5.2.dylib */,
+				96EF6A612A0E6DE900C91BBC /* liballegro_main.dylib */,
+				96EF6A722A0E6DEB00C91BBC /* liballegro_memfile.5.2.dylib */,
+				96EF6A5F2A0E6DE800C91BBC /* liballegro_memfile.dylib */,
+				96EF6A672A0E6DEA00C91BBC /* liballegro_physfs.5.2.dylib */,
+				96EF6A652A0E6DE900C91BBC /* liballegro_physfs.dylib */,
+				96EF6A5D2A0E6DE800C91BBC /* liballegro_primitives.5.2.dylib */,
+				96EF6A6D2A0E6DEA00C91BBC /* liballegro_primitives.dylib */,
+				96EF6A6A2A0E6DEA00C91BBC /* liballegro_ttf.5.2.dylib */,
+				96EF6A5E2A0E6DE800C91BBC /* liballegro_ttf.dylib */,
+				96EF6A692A0E6DEA00C91BBC /* liballegro_video.5.2.dylib */,
+				96EF6A742A0E6DEB00C91BBC /* liballegro_video.dylib */,
+				96EF6A6C2A0E6DEA00C91BBC /* liballegro.5.2.dylib */,
+				96EF6A602A0E6DE900C91BBC /* liballegro.dylib */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		96EF6A452A0E5BAB00C91BBC /* allegro-test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 96EF6A592A0E5BAC00C91BBC /* Build configuration list for PBXNativeTarget "allegro-test" */;
+			buildPhases = (
+				96EF6A422A0E5BAB00C91BBC /* Sources */,
+				96EF6A432A0E5BAB00C91BBC /* Frameworks */,
+				96EF6A442A0E5BAB00C91BBC /* Resources */,
+				96EF6AAB2A0E6E0300C91BBC /* Embed Libraries */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "allegro-test";
+			productName = "allegro-test";
+			productReference = 96EF6A462A0E5BAB00C91BBC /* allegro-test.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		96EF6A3E2A0E5BAB00C91BBC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					96EF6A452A0E5BAB00C91BBC = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = 96EF6A412A0E5BAB00C91BBC /* Build configuration list for PBXProject "allegro-test" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 96EF6A3D2A0E5BAB00C91BBC;
+			productRefGroup = 96EF6A472A0E5BAB00C91BBC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				96EF6A452A0E5BAB00C91BBC /* allegro-test */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		96EF6A442A0E5BAB00C91BBC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96EF6AFE2A0E7AB100C91BBC /* resources in Resources */,
+				96EF6B0D2A0E7AB100C91BBC /* NTHU_I2P_MiniProject2.entitlements.xml in Resources */,
+				96EF6B0F2A0E7AB100C91BBC /* log.txt in Resources */,
+				96EF6A502A0E5BAC00C91BBC /* Assets.xcassets in Resources */,
+				96EF6AF52A0E7AB100C91BBC /* Base.lproj in Resources */,
+				96EF6A532A0E5BAC00C91BBC /* Main.storyboard in Resources */,
+				96EF6B012A0E7AB100C91BBC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		96EF6A422A0E5BAB00C91BBC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96EF6B0B2A0E7AB100C91BBC /* LOG.cpp in Sources */,
+				96EF6B132A0E7AB100C91BBC /* ViewController.m in Sources */,
+				96EF6B002A0E7AB100C91BBC /* RedNormalEnemy.cpp in Sources */,
+				96EF6B0C2A0E7AB100C91BBC /* IScene.cpp in Sources */,
+				96EF6B032A0E7AB100C91BBC /* TurretButton.cpp in Sources */,
+				96EF6AF42A0E7AB100C91BBC /* Resources.cpp in Sources */,
+				96EF6B142A0E7AB100C91BBC /* Label.cpp in Sources */,
+				96EF6B162A0E7AB100C91BBC /* StageSelectScene.cpp in Sources */,
+				96EF6AAD2A0E6EC600C91BBC /* main.cpp in Sources */,
+				96EF6B022A0E7AB100C91BBC /* Turret.cpp in Sources */,
+				96EF6B092A0E7AB100C91BBC /* Sprite.cpp in Sources */,
+				96EF6AFB2A0E7AB100C91BBC /* main.cpp in Sources */,
+				96EF6B082A0E7AB100C91BBC /* PlugGunTurret.cpp in Sources */,
+				96EF6B112A0E7AB100C91BBC /* Collider.cpp in Sources */,
+				96EF6B0A2A0E7AB100C91BBC /* Allegro5Exception.cpp in Sources */,
+				96EF6B172A0E7AB100C91BBC /* StartScene.cpp in Sources */,
+				96EF6AF92A0E7AB100C91BBC /* ExplosionEffect.cpp in Sources */,
+				96EF6B072A0E7AB100C91BBC /* IObject.cpp in Sources */,
+				96EF6B192A0E7AB100C91BBC /* Group.cpp in Sources */,
+				96EF6AFD2A0E7AB100C91BBC /* Point.cpp in Sources */,
+				96EF6B152A0E7AB100C91BBC /* Bullet.cpp in Sources */,
+				96EF6AF72A0E7AB100C91BBC /* Enemy.cpp in Sources */,
+				96EF6B042A0E7AB100C91BBC /* WinScene.cpp in Sources */,
+				96EF6AFC2A0E7AB100C91BBC /* ImageButton.cpp in Sources */,
+				96EF6B062A0E7AB100C91BBC /* DirtyEffect.cpp in Sources */,
+				96EF6AF82A0E7AB100C91BBC /* IControl.cpp in Sources */,
+				96EF6B0E2A0E7AB100C91BBC /* Image.cpp in Sources */,
+				96EF6B102A0E7AB100C91BBC /* WoodBullet.cpp in Sources */,
+				96EF6B122A0E7AB100C91BBC /* AudioHelper.cpp in Sources */,
+				96EF6A4E2A0E5BAB00C91BBC /* ViewController.m in Sources */,
+				96EF6B052A0E7AB100C91BBC /* PlayScene.cpp in Sources */,
+				96EF6B182A0E7AB100C91BBC /* Plane.cpp in Sources */,
+				96EF6AF62A0E7AB100C91BBC /* LoseScene.cpp in Sources */,
+				96EF6AFF2A0E7AB100C91BBC /* Slider.cpp in Sources */,
+				96EF6AFA2A0E7AB100C91BBC /* GameEngine.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		96EF6A512A0E5BAC00C91BBC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				96EF6A522A0E5BAC00C91BBC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		96EF6A572A0E5BAC00C91BBC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = /usr/local/include;
+				LIBRARY_SEARCH_PATHS = /usr/local/lib;
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		96EF6A582A0E5BAC00C91BBC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = /usr/local/include;
+				LIBRARY_SEARCH_PATHS = /usr/local/lib;
+				MACOSX_DEPLOYMENT_TARGET = 12.6;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		96EF6A5A2A0E5BAC00C91BBC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "allegro-test/allegro_test.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/Cellar/allegro/5.2.8.0_2/lib,
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Shem-s.allegro-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		96EF6A5B2A0E5BAC00C91BBC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "allegro-test/allegro_test.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					/opt/homebrew/Cellar/allegro/5.2.8.0_2/lib,
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Shem-s.allegro-test";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		96EF6A412A0E5BAB00C91BBC /* Build configuration list for PBXProject "allegro-test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96EF6A572A0E5BAC00C91BBC /* Debug */,
+				96EF6A582A0E5BAC00C91BBC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		96EF6A592A0E5BAC00C91BBC /* Build configuration list for PBXNativeTarget "allegro-test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96EF6A5A2A0E5BAC00C91BBC /* Debug */,
+				96EF6A5B2A0E5BAC00C91BBC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 96EF6A3E2A0E5BAB00C91BBC /* Project object */;
+}
